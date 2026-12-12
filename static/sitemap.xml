@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
     <!-- Page principale -->
     <url>
@@ -8,118 +9,126 @@
         <priority>1.0</priority>
     </url>
 
-
     <!-- ================================================== -->
-    <!-- Pages françaises                                   -->
+    <!-- TIME CALC                                         -->
     <!-- ================================================== -->
 
     <url>
         <loc>https://pg-chrono.fr/fr/timecalc</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pg-chrono.fr/fr/timecalc"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pg-chrono.fr/en/timecalc"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pg-chrono.fr/de/timecalc"/>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
-
-    <url>
-        <loc>https://pg-chrono.fr/fr/help</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-
-    <url>
-        <loc>https://pg-chrono.fr/fr/help_timecalc</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-
-    <url>
-        <loc>https://pg-chrono.fr/fr/about</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.5</priority>
-    </url>
-
-
-    <!-- ================================================== -->
-    <!-- Pages anglaises                                    -->
-    <!-- ================================================== -->
 
     <url>
         <loc>https://pg-chrono.fr/en/timecalc</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pg-chrono.fr/fr/timecalc"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pg-chrono.fr/en/timecalc"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pg-chrono.fr/de/timecalc"/>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
+    </url>
+
+    <url>
+        <loc>https://pg-chrono.fr/de/timecalc</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pg-chrono.fr/fr/timecalc"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pg-chrono.fr/en/timecalc"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pg-chrono.fr/de/timecalc"/>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- ================================================== -->
+    <!-- HELP                                               -->
+    <!-- ================================================== -->
+
+    <url>
+        <loc>https://pg-chrono.fr/fr/help</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pg-chrono.fr/fr/help"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pg-chrono.fr/en/help"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pg-chrono.fr/de/help"/>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
     </url>
 
     <url>
         <loc>https://pg-chrono.fr/en/help</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pg-chrono.fr/fr/help"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pg-chrono.fr/en/help"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pg-chrono.fr/de/help"/>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
-    </url>
-
-    <url>
-        <loc>https://pg-chrono.fr/en/help_timecalc</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-
-    <url>
-        <loc>https://pg-chrono.fr/en/about</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.5</priority>
-    </url>
-
-
-    <!-- ================================================== -->
-    <!-- Pages allemandes                                   -->
-    <!-- ================================================== -->
-
-    <url>
-        <loc>https://pg-chrono.fr/de/timecalc</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
     </url>
 
     <url>
         <loc>https://pg-chrono.fr/de/help</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pg-chrono.fr/fr/help"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pg-chrono.fr/en/help"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pg-chrono.fr/de/help"/>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
+    </url>
+
+    <!-- ================================================== -->
+    <!-- HELP TIME CALC                                     -->
+    <!-- ================================================== -->
+
+    <url>
+        <loc>https://pg-chrono.fr/fr/help_timecalc</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pg-chrono.fr/fr/help_timecalc"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pg-chrono.fr/en/help_timecalc"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pg-chrono.fr/de/help_timecalc"/>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+    <url>
+        <loc>https://pg-chrono.fr/en/help_timecalc</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pg-chrono.fr/fr/help_timecalc"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pg-chrono.fr/en/help_timecalc"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pg-chrono.fr/de/help_timecalc"/>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
     </url>
 
     <url>
         <loc>https://pg-chrono.fr/de/help_timecalc</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pg-chrono.fr/fr/help_timecalc"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pg-chrono.fr/en/help_timecalc"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pg-chrono.fr/de/help_timecalc"/>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
 
+    <!-- ================================================== -->
+    <!-- ABOUT                                              -->
+    <!-- ================================================== -->
+
     <url>
-        <loc>https://pg-chrono.fr/de/about</loc>
+        <loc>https://pg-chrono.fr/fr/about</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pg-chrono.fr/fr/about"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pg-chrono.fr/en/about"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pg-chrono.fr/de/about"/>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
     </url>
 
-
-    <!-- ================================================== -->
-    <!-- Anciennes URL conservées                           -->
-    <!-- ================================================== -->
-
     <url>
-        <loc>https://pg-chrono.fr/timecalc</loc>
+        <loc>https://pg-chrono.fr/en/about</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pg-chrono.fr/fr/about"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pg-chrono.fr/en/about"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pg-chrono.fr/de/about"/>
         <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
+        <priority>0.5</priority>
     </url>
 
     <url>
-        <loc>https://pg-chrono.fr/help</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-
-    <url>
-        <loc>https://pg-chrono.fr/help_timecalc</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-
-    <url>
-        <loc>https://pg-chrono.fr/about</loc>
+        <loc>https://pg-chrono.fr/de/about</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pg-chrono.fr/fr/about"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pg-chrono.fr/en/about"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pg-chrono.fr/de/about"/>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
     </url>

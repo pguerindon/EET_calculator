@@ -580,7 +580,7 @@
 
             <button
                 type="button"
-                onclick="window.location.href='/help'">
+                onclick="window.location.href='/{{ langue }}/help'">
 
                 {{ txt.aide }}
 
@@ -589,22 +589,20 @@
 
             <button
                 type="button"
-                onclick="window.location.href='/timecalc'">
+                onclick="window.location.href='/{{ langue }}/timecalc'">
 
                 {{ txt.calculatrice_horaire }}
 
             </button>
 
-
             <button
                 type="button"
-                onclick="window.location.href='/about'">
+                onclick="window.location.href='/{{ langue }}/about'">
 
                 {{ txt.a_propos }}
 
             </button>
-
-
+            
             <p id="message_validation"></p>
 
         </div>

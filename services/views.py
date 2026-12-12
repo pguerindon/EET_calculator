@@ -47,6 +47,7 @@ def _contexte(langue_forcee=None):
 
     if langue_forcee in SUPPORTED_LANGUAGES:
         langue = langue_forcee
+        session["langue"] = langue
     else:
         langue = get_langue()
 
